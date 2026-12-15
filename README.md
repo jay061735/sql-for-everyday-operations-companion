@@ -2,6 +2,8 @@
 
 48 exercises and eight checkpoint extensions. All records are fictional. Keep these disposable practice files separate from real business files. Initial download is required; no account or payment is needed to run the downloaded files. No continuing internet connection is required for the Python route.
 
+[Try a free exercise: Why a SQL JOIN doubles your totals (SQLite)](examples/sql-join-double-counting-sqlite.md).
+
 ## First result
 1. Extract the ZIP, then open the companion folder. Keep its contents together.
 2. Install Python 3.9 or newer if it is not already available, using python.org/downloads. Installation requires an initial download. Python includes sqlite3; no pip packages are needed. SQLite 3.25 or newer is required for the window lessons. Run `SELECT sqlite_version();` to check.
